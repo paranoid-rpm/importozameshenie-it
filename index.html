@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Импортозамещение в IT | Обществознание</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/retro.css" />
+</head>
+<body>
+
+  <!-- ЗАГРУЗОЧНЫЙ ЭКРАН -->
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-title">ЗАГРУЗКА СИСТЕМЫ...</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+      <div class="loader-msg" id="loaderMsg">Инициализация модуля импортозамещения...</div>
+    </div>
+  </div>
+
+  <!-- ШАПКА -->
+  <header id="main-header">
+    <div class="header-scanlines"></div>
+    <div class="header-content">
+      <div class="header-logo">
+        <span class="pixel-flag">🇷🇺</span>
+        <div class="header-titles">
+          <h1 class="site-title">ИМПОРТОЗАМЕЩЕНИЕ В IT</h1>
+          <p class="site-subtitle">Направления в условиях современной экономической ситуации</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#theory">📚 Теория</a>
+        <a href="#directions">🗂 Направления</a>
+        <a href="#software">💾 ПО</a>
+        <a href="#hardware">🖥 Железо</a>
+        <a href="#timeline">📅 Хронология</a>
+        <a href="#stats">📊 Статистика</a>
+        <a href="#examples">🏭 Примеры</a>
+        <a href="#quiz">🎮 Квиз</a>
+      </nav>
+    </div>
+    <div class="marquee-bar">
+      <div class="marquee-inner">⚡ ИМПОРТОЗАМЕЩЕНИЕ — КУРС НА ТЕХНОЛОГИЧЕСКИЙ СУВЕРЕНИТЕТ &nbsp;&nbsp;&nbsp; 💾 ОТЕЧЕСТВЕННОЕ ПО — ОСНОВА ЦИФРОВОЙ БЕЗОПАСНОСТИ &nbsp;&nbsp;&nbsp; 🖥 РОССИЙСКИЕ ПРОЦЕССОРЫ ЭЛЬБРУС И БАЙКАЛ &nbsp;&nbsp;&nbsp; 📡 НАЦИОНАЛЬНАЯ ПРОГРАММА «ЦИФРОВАЯ ЭКОНОМИКА» &nbsp;&nbsp;&nbsp; 🛡 ЗАЩИТА КРИТИЧЕСКОЙ ИНФОРМАЦИОННОЙ ИНФРАСТРУКТУРЫ &nbsp;&nbsp;&nbsp;</div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-pixels"></div>
+    <div class="hero-content">
+      <div class="hero-badge">ОБЩЕСТВОЗНАНИЕ / IT / ЭКОНОМИКА</div>
+      <h2 class="hero-title">Технологический суверенитет России</h2>
+      <p class="hero-desc">Комплексное исследование процессов замещения иностранных IT-решений отечественными разработками в условиях санкционного давления и новой экономической реальности</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">2014</span>
+          <span class="hero-stat-label">Начало активного курса</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">6</span>
+          <span class="hero-stat-label">Ключевых направлений</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">16000+</span>
+          <span class="hero-stat-label">Продуктов в реестре Минцифры</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">2030</span>
+          <span class="hero-stat-label">Целевой горизонт</span>
+        </div>
+      </div>
+      <a href="#theory" class="hero-btn">[ НАЧАТЬ ИЗУЧЕНИЕ ]</a>
+    </div>
+  </section>
+
+  <!-- ТЕОРИЯ -->
+  <section id="theory" class="section">
+    <div class="section-header">
+      <div class="section-icon">📚</div>
+      <h2 class="section-title">Теоретические основы</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="theory-grid">
+      <div class="theory-card pixel-card">
+        <div class="theory-card-icon">📖</div>
+        <h3>Что такое импортозамещение?</h3>
+        <p>Импортозамещение — это государственная политика, направленная на замену импортируемых товаров и услуг продукцией отечественного производства. В сфере IT это означает переход с зарубежного программного обеспечения и оборудования на российские аналоги.</p>
+        <p>Цель — снижение зависимости от иностранных технологий, обеспечение информационной безопасности и технологического суверенитета страны.</p>
+      </div>
+      <div class="theory-card pixel-card">
+        <div class="theory-card-icon">⚡</div>
+        <h3>Причины и предпосылки</h3>
+        <ul>
+          <li>Введение западных санкций против России (2014, 2022)</li>
+          <li>Уход крупных иностранных IT-компаний с российского рынка</li>
+          <li>Блокировка доступа к зарубежному ПО и сервисам</li>
+          <li>Угрозы информационной безопасности при использовании иностранных систем</li>
+          <li>Отток квалифицированных кадров и необходимость самодостаточности</li>
+          <li>Геополитическая нестабильность и необходимость суверенитета</li>
+        </ul>
+      </div>
+      <div class="theory-card pixel-card">
+        <div class="theory-card-icon">🏛</div>
+        <h3>Нормативная база</h3>
+        <ul>
+          <li><strong>ФЗ №188 (2015)</strong> — обязательный приоритет российского ПО при госзакупках</li>
+          <li><strong>Реестр Минцифры</strong> — официальный реестр российского ПО и баз данных</li>
+          <li><strong>Указ Президента №250 (2022)</strong> — запрет на использование иностранного ПО на критической инфраструктуре с 2025 года</li>
+          <li><strong>Нацпрограмма «Цифровая экономика»</strong> — стратегический документ развития отрасли</li>
+          <li><strong>ГОСТ Р 56938</strong> — стандарты безопасности информационных систем</li>
+        </ul>
+      </div>
+      <div class="theory-card pixel-card">
+        <div class="theory-card-icon">🎯</div>
+        <h3>Стратегические цели</h3>
+        <p>К 2030 году Россия должна достичь следующих показателей согласно государственным программам:</p>
+        <ul>
+          <li>Доля отечественного ПО в органах власти — не менее 90%</li>
+          <li>Переход государственных компаний на российские облачные платформы</li>
+          <li>Создание собственной экосистемы промышленного ПО</li>
+          <li>Разработка отечественных микропроцессоров и серверов</li>
+          <li>Обеспечение независимости критической инфраструктуры</li>
+        </ul>
+      </div>
+      <div class="theory-card pixel-card wide">
+        <div class="theory-card-icon">💡</div>
+        <h3>Технологический суверенитет: ключевое понятие</h3>
+        <p><strong>Технологический суверенитет</strong> — способность государства самостоятельно разрабатывать, производить и использовать ключевые технологии, необходимые для обеспечения национальной безопасности, экономического развития и благополучия граждан.</p>
+        <div class="sovereignty-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">🔒</span>
+            <span class="pillar-name">Безопасность</span>
+            <span class="pillar-desc">Защита данных и инфраструктуры</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">⚙️</span>
+            <span class="pillar-name">Независимость</span>
+            <span class="pillar-desc">Отсутствие внешних блокировок</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">📈</span>
+            <span class="pillar-name">Развитие</span>
+            <span class="pillar-desc">Рост отечественной отрасли</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🌍</span>
+            <span class="pillar-name">Конкурентность</span>
+            <span class="pillar-desc">Экспорт технологий за рубеж</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- НАПРАВЛЕНИЯ -->
+  <section id="directions" class="section section-dark">
+    <div class="section-header">
+      <div class="section-icon">🗂</div>
+      <h2 class="section-title">Ключевые направления</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="directions-grid">
+      <div class="dir-card pixel-card" data-dir="1">
+        <div class="dir-num">01</div>
+        <div class="dir-icon">💻</div>
+        <h3>Операционные системы</h3>
+        <p>Разработка и внедрение отечественных ОС на базе Linux для государственного сектора, образования и бизнеса. Главные игроки: Astra Linux, ALT Linux, РЕД ОС.</p>
+        <div class="dir-progress">
+          <span>Прогресс перехода</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+          <span class="progress-val">65%</span>
+        </div>
+        <button class="dir-btn" onclick="toggleDetails('dir-detail-1')">[ ПОДРОБНЕЕ ]</button>
+        <div id="dir-detail-1" class="dir-details hidden">
+          <p>Astra Linux Special Edition используется в Министерстве обороны и ФСБ. РЕД ОС сертифицирована ФСТЭК. ALT Linux применяется в тысячах школ по всей России.</p>
+        </div>
+      </div>
+      <div class="dir-card pixel-card" data-dir="2">
+        <div class="dir-num">02</div>
+        <div class="dir-icon">📝</div>
+        <h3>Офисные приложения</h3>
+        <p>Замена Microsoft Office на российские офисные пакеты. Ключевые продукты: МойОфис, Р7-Офис, LibreOffice (адаптированный).</p>
+        <div class="dir-progress">
+          <span>Прогресс перехода</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:72%"></div></div>
+          <span class="progress-val">72%</span>
+        </div>
+        <button class="dir-btn" onclick="toggleDetails('dir-detail-2')">[ ПОДРОБНЕЕ ]</button>
+        <div id="dir-detail-2" class="dir-details hidden">
+          <p>МойОфис активно внедряется в госструктуры. Р7-Офис ориентирован на корпоративный сегмент. Оба продукта обеспечивают совместимость с форматами Microsoft.</p>
+        </div>
+      </div>
+      <div class="dir-card pixel-card" data-dir="3">
+        <div class="dir-num">03</div>
+        <div class="dir-icon">🗄️</div>
+        <h3>СУБД и базы данных</h3>
+        <p>Переход от Oracle, Microsoft SQL Server к отечественным СУБД: PostgreSQL (Postgres Pro), Tantor, Ред База Данных, ЛИНТЕР.</p>
+        <div class="dir-progress">
+          <span>Прогресс перехода</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:58%"></div></div>
+          <span class="progress-val">58%</span>
+        </div>
+        <button class="dir-btn" onclick="toggleDetails('dir-detail-3')">[ ПОДРОБНЕЕ ]</button>
+        <div id="dir-detail-3" class="dir-details hidden">
+          <p>Postgres Pro — наиболее зрелая отечественная СУБД, основана на PostgreSQL. Используется в Сбере, ВТБ, Росатоме и тысячах других организаций.</p>
+        </div>
+      </div>
+      <div class="dir-card pixel-card" data-dir="4">
+        <div class="dir-num">04</div>
+        <div class="dir-icon">☁️</div>
+        <h3>Облачные платформы</h3>
+        <p>Создание суверенных облаков взамен AWS, Azure, Google Cloud. Лидеры: Яндекс.Облако, SberCloud, VK Cloud, Ростелеком-Солар.</p>
+        <div class="dir-progress">
+          <span>Прогресс перехода</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:51%"></div></div>
+          <span class="progress-val">51%</span>
+        </div>
+        <button class="dir-btn" onclick="toggleDetails('dir-detail-4')">[ ПОДРОБНЕЕ ]</button>
+        <div id="dir-detail-4" class="dir-details hidden">
+          <p>Яндекс.Облако — крупнейшая платформа с более чем 80 сервисами. SberCloud специализируется на финансовом секторе и критической инфраструктуре.</p>
+        </div>
+      </div>
+      <div class="dir-card pixel-card" data-dir="5">
+        <div class="dir-num">05</div>
+        <div class="dir-icon">🔧</div>
+        <h3>Промышленное ПО (CAD/ERP)</h3>
+        <p>Замена SAP, AutoCAD, SolidWorks. Российские решения: 1С:ERP, САПР Компас-3D (АСКОН), nanoCAD, Renga.</p>
+        <div class="dir-progress">
+          <span>Прогресс перехода</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:44%"></div></div>
+          <span class="progress-val">44%</span>
+        </div>
+        <button class="dir-btn" onclick="toggleDetails('dir-detail-5')">[ ПОДРОБНЕЕ ]</button>
+        <div id="dir-detail-5" class="dir-details hidden">
+          <p>1С — абсолютный лидер в ERP-сегменте. КОМПАС-3D используется в машиностроении, авиа- и судостроении. nanoCAD входит в реестр отечественного ПО и поддерживает форматы AutoCAD.</p>
+        </div>
+      </div>
+      <div class="dir-card pixel-card" data-dir="6">
+        <div class="dir-num">06</div>
+        <div class="dir-icon">🖥️</div>
+        <h3>Аппаратное обеспечение</h3>
+        <p>Разработка отечественных процессоров и серверов: Эльбрус (МЦСТ), Байкал (Байкал Электроникс), серверы Aquarius, IRU, Kraftway.</p>
+        <div class="dir-progress">
+          <span>Прогресс перехода</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:28%"></div></div>
+          <span class="progress-val">28%</span>
+        </div>
+        <button class="dir-btn" onclick="toggleDetails('dir-detail-6')">[ ПОДРОБНЕЕ ]</button>
+        <div id="dir-detail-6" class="dir-details hidden">
+          <p>Эльбрус — семейство процессоров с оригинальной архитектурой VLIW, применяется в военных и государственных системах. Байкал-М использует архитектуру ARM и предназначен для настольных ПК и серверов начального уровня.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ -->
+  <section id="software" class="section">
+    <div class="section-header">
+      <div class="section-icon">💾</div>
+      <h2 class="section-title">Отечественное ПО: полный каталог</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="sw-tabs">
+      <button class="sw-tab active" onclick="switchTab('os')">ОС</button>
+      <button class="sw-tab" onclick="switchTab('office')">Офис</button>
+      <button class="sw-tab" onclick="switchTab('db')">СУБД</button>
+      <button class="sw-tab" onclick="switchTab('cloud')">Облака</button>
+      <button class="sw-tab" onclick="switchTab('security')">Безопасность</button>
+      <button class="sw-tab" onclick="switchTab('comm')">Коммуникации</button>
+    </div>
+    <div id="sw-content">
+      <!-- OS -->
+      <div id="tab-os" class="sw-panel active">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card">
+            <div class="sw-logo os-logo">A</div>
+            <h4>Astra Linux</h4>
+            <p>Защищённая ОС для госсектора и военных нужд. Сертифицирована ФСБ и ФСТЭК.</p>
+            <div class="sw-tags"><span class="tag">Госсектор</span><span class="tag">Безопасность</span></div>
+            <div class="sw-replace">Заменяет: <strong>Windows</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo os-logo">R</div>
+            <h4>РЕД ОС</h4>
+            <p>Российская операционная система для корпоративного рынка на основе Linux. Входит в реестр Минцифры.</p>
+            <div class="sw-tags"><span class="tag">Корпорации</span><span class="tag">Linux</span></div>
+            <div class="sw-replace">Заменяет: <strong>Windows Server</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo os-logo">AL</div>
+            <h4>ALT Linux</h4>
+            <p>Семейство дистрибутивов для образования, рабочих станций и серверов. Широко используется в школах.</p>
+            <div class="sw-tags"><span class="tag">Образование</span><span class="tag">Бесплатно</span></div>
+            <div class="sw-replace">Заменяет: <strong>Windows 10/11</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo os-logo">R</div>
+            <h4>Rosa Linux</h4>
+            <p>Отечественный дистрибутив с дружественным интерфейсом, ориентированный на обычных пользователей.</p>
+            <div class="sw-tags"><span class="tag">Домашние пользователи</span></div>
+            <div class="sw-replace">Заменяет: <strong>Windows</strong></div>
+          </div>
+        </div>
+      </div>
+      <!-- OFFICE -->
+      <div id="tab-office" class="sw-panel hidden">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card">
+            <div class="sw-logo off-logo">МО</div>
+            <h4>МойОфис</h4>
+            <p>Полнофункциональный офисный пакет с текстовым редактором, таблицами, презентациями и почтой.</p>
+            <div class="sw-tags"><span class="tag">Госсектор</span><span class="tag">Облако</span></div>
+            <div class="sw-replace">Заменяет: <strong>Microsoft Office 365</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo off-logo">Р7</div>
+            <h4>Р7-Офис</h4>
+            <p>Корпоративный офисный пакет с веб-редактором, поддержкой совместной работы и мобильными приложениями.</p>
+            <div class="sw-tags"><span class="tag">Корпорации</span><span class="tag">Совместная работа</span></div>
+            <div class="sw-replace">Заменяет: <strong>Microsoft Office / Google Docs</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo off-logo">1С</div>
+            <h4>1С:Документооборот</h4>
+            <p>Система электронного документооборота от 1С. Интегрируется с 1С:ERP и другими продуктами экосистемы.</p>
+            <div class="sw-tags"><span class="tag">ЭДО</span><span class="tag">1С-экосистема</span></div>
+            <div class="sw-replace">Заменяет: <strong>SharePoint</strong></div>
+          </div>
+        </div>
+      </div>
+      <!-- DB -->
+      <div id="tab-db" class="sw-panel hidden">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card">
+            <div class="sw-logo db-logo">PP</div>
+            <h4>Postgres Pro</h4>
+            <p>Российская коммерческая СУБД на основе PostgreSQL с расширенными возможностями безопасности и производительности.</p>
+            <div class="sw-tags"><span class="tag">Реляционная</span><span class="tag">Open Source</span></div>
+            <div class="sw-replace">Заменяет: <strong>Oracle DB / MS SQL</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo db-logo">Л</div>
+            <h4>ЛИНТЕР</h4>
+            <p>Отечественная СУБД от РЕЛЭКС с сертификатами безопасности. Используется в госсекторе и оборонной промышленности.</p>
+            <div class="sw-tags"><span class="tag">Безопасность</span><span class="tag">Госсектор</span></div>
+            <div class="sw-replace">Заменяет: <strong>Oracle</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo db-logo">T</div>
+            <h4>Tantor</h4>
+            <p>Новая российская СУБД от компании Postgres Professional, с акцентом на высокую доступность и производительность.</p>
+            <div class="sw-tags"><span class="tag">Enterprise</span><span class="tag">PostgreSQL</span></div>
+            <div class="sw-replace">Заменяет: <strong>Oracle / MS SQL Server</strong></div>
+          </div>
+        </div>
+      </div>
+      <!-- CLOUD -->
+      <div id="tab-cloud" class="sw-panel hidden">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card">
+            <div class="sw-logo cl-logo">ЯО</div>
+            <h4>Яндекс.Облако</h4>
+            <p>Крупнейшая российская облачная платформа: вычисления, хранилище, ML, базы данных. Более 80 сервисов.</p>
+            <div class="sw-tags"><span class="tag">IaaS</span><span class="tag">ML/AI</span></div>
+            <div class="sw-replace">Заменяет: <strong>AWS / Google Cloud</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo cl-logo">SC</div>
+            <h4>SberCloud</h4>
+            <p>Облачная платформа Сбера для корпоративных клиентов с акцентом на финансовый сектор и безопасность данных.</p>
+            <div class="sw-tags"><span class="tag">Финтех</span><span class="tag">Безопасность</span></div>
+            <div class="sw-replace">Заменяет: <strong>Azure / AWS</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo cl-logo">VK</div>
+            <h4>VK Cloud</h4>
+            <p>Облако VK Group с сервисами виртуализации, объектного хранилища и управляемых баз данных.</p>
+            <div class="sw-tags"><span class="tag">IaaS</span><span class="tag">PaaS</span></div>
+            <div class="sw-replace">Заменяет: <strong>AWS / DigitalOcean</strong></div>
+          </div>
+        </div>
+      </div>
+      <!-- SECURITY -->
+      <div id="tab-security" class="sw-panel hidden">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card">
+            <div class="sw-logo sec-logo">КС</div>
+            <h4>Касперский</h4>
+            <p>Мировой лидер в антивирусных решениях. Kaspersky Endpoint Security используется в большинстве госорганов РФ.</p>
+            <div class="sw-tags"><span class="tag">Антивирус</span><span class="tag">EDR</span></div>
+            <div class="sw-replace">Заменяет: <strong>Symantec / McAfee</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo sec-logo">КД</div>
+            <h4>КриптоПро</h4>
+            <p>Российская система криптографической защиты информации. Стандарт де-факто для электронной подписи в России.</p>
+            <div class="sw-tags"><span class="tag">СКЗИ</span><span class="tag">ЭЦП</span></div>
+            <div class="sw-replace">Заменяет: <strong>Иностранные СКЗИ</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo sec-logo">СС</div>
+            <h4>Ростелеком-Солар</h4>
+            <p>Национальный провайдер кибербезопасности. Услуги SOC, защита от DDoS, мониторинг угроз для крупного бизнеса.</p>
+            <div class="sw-tags"><span class="tag">SOC</span><span class="tag">Мониторинг</span></div>
+            <div class="sw-replace">Заменяет: <strong>Splunk / IBM QRadar</strong></div>
+          </div>
+        </div>
+      </div>
+      <!-- COMM -->
+      <div id="tab-comm" class="sw-panel hidden">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card">
+            <div class="sw-logo com-logo">ТМ</div>
+            <h4>TrueConf</h4>
+            <p>Российская платформа видеоконференцсвязи корпоративного уровня. Поддерживает до 1500 участников онлайн.</p>
+            <div class="sw-tags"><span class="tag">ВКС</span><span class="tag">Корпорации</span></div>
+            <div class="sw-replace">Заменяет: <strong>Zoom / Teams</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo com-logo">ВТ</div>
+            <h4>VK Teams (Myteam)</h4>
+            <p>Корпоративный мессенджер и видеосвязь от VK Group. Поддерживает on-premise развёртывание.</p>
+            <div class="sw-tags"><span class="tag">Мессенджер</span><span class="tag">On-Premise</span></div>
+            <div class="sw-replace">Заменяет: <strong>Slack / Teams</strong></div>
+          </div>
+          <div class="sw-card pixel-card">
+            <div class="sw-logo com-logo">ЯМ</div>
+            <h4>Яндекс 360</h4>
+            <p>Корпоративная экосистема: почта, диск, телемост, трекер, вики. Полный аналог Google Workspace.</p>
+            <div class="sw-tags"><span class="tag">Экосистема</span><span class="tag">SaaS</span></div>
+            <div class="sw-replace">Заменяет: <strong>Google Workspace</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЖЕЛЕЗО -->
+  <section id="hardware" class="section section-dark">
+    <div class="section-header">
+      <div class="section-icon">🖥</div>
+      <h2 class="section-title">Отечественное железо</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="hw-grid">
+      <div class="hw-card pixel-card">
+        <div class="hw-header">
+          <div class="hw-icon">⚙️</div>
+          <div>
+            <h3>Эльбрус (МЦСТ)</h3>
+            <span class="hw-badge">Процессор</span>
+          </div>
+        </div>
+        <p>Российский процессор с оригинальной архитектурой VLIW (Very Long Instruction Word). Разработан МЦСТ (Москва). Используется в военных и государственных системах, защищённых рабочих станциях и серверах.</p>
+        <div class="hw-specs">
+          <div class="spec"><span class="spec-k">Архитектура:</span><span class="spec-v">VLIW / e2k</span></div>
+          <div class="spec"><span class="spec-k">Последняя модель:</span><span class="spec-v">Эльбрус-16С</span></div>
+          <div class="spec"><span class="spec-k">Тактовая частота:</span><span class="spec-v">до 2 ГГц</span></div>
+          <div class="spec"><span class="spec-k">Применение:</span><span class="spec-v">Гос. и военный сектор</span></div>
+        </div>
+      </div>
+      <div class="hw-card pixel-card">
+        <div class="hw-header">
+          <div class="hw-icon">⚙️</div>
+          <div>
+            <h3>Байкал (BE)</h3>
+            <span class="hw-badge">Процессор</span>
+          </div>
+        </div>
+        <p>Российский процессор от компании «Байкал Электроникс», основанный на лицензированной архитектуре ARM. Предназначен для настольных компьютеров, серверов начального уровня и встраиваемых систем.</p>
+        <div class="hw-specs">
+          <div class="spec"><span class="spec-k">Архитектура:</span><span class="spec-v">ARM Cortex-A57</span></div>
+          <div class="spec"><span class="spec-k">Последняя модель:</span><span class="spec-v">Байкал-М1</span></div>
+          <div class="spec"><span class="spec-k">Ядра:</span><span class="spec-v">8 ядер</span></div>
+          <div class="spec"><span class="spec-k">Применение:</span><span class="spec-v">ПК, серверы, ТВ-приставки</span></div>
+        </div>
+      </div>
+      <div class="hw-card pixel-card">
+        <div class="hw-header">
+          <div class="hw-icon">🖥</div>
+          <div>
+            <h3>Aquarius</h3>
+            <span class="hw-badge">Серверы / ПК</span>
+          </div>
+        </div>
+        <p>Один из ведущих российских производителей серверов, рабочих станций и планшетов. Продукция включена в реестр российской промышленной продукции. Поставляет оборудование в госструктуры и коммерческие организации.</p>
+        <div class="hw-specs">
+          <div class="spec"><span class="spec-k">Тип:</span><span class="spec-v">Серверы, ПК, ноутбуки</span></div>
+          <div class="spec"><span class="spec-k">Процессоры:</span><span class="spec-v">Intel, AMD, Эльбрус</span></div>
+          <div class="spec"><span class="spec-k">Клиенты:</span><span class="spec-v">Правительство РФ, Росатом</span></div>
+        </div>
+      </div>
+      <div class="hw-card pixel-card">
+        <div class="hw-header">
+          <div class="hw-icon">📡</div>
+          <div>
+            <h3>Элвис (СКИФ)</h3>
+            <span class="hw-badge">Микроэлектроника</span>
+          </div>
+        </div>
+        <p>Российская компания «Элвис» разрабатывает SoC-процессоры для систем безопасности, видеоаналитики и интернета вещей. Серия СКИФ используется в системах видеонаблюдения и обработки сигналов.</p>
+        <div class="hw-specs">
+          <div class="spec"><span class="spec-k">Тип:</span><span class="spec-v">SoC, встраиваемые системы</span></div>
+          <div class="spec"><span class="spec-k">Применение:</span><span class="spec-v">IoT, видеоаналитика</span></div>
+          <div class="spec"><span class="spec-k">Архитектура:</span><span class="spec-v">MIPS / собственная</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ХРОНОЛОГИЯ -->
+  <section id="timeline" class="section">
+    <div class="section-header">
+      <div class="section-icon">📅</div>
+      <h2 class="section-title">Хронология событий</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item left">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2014</div>
+          <h4>Первые санкции и старт курса</h4>
+          <p>После присоединения Крыма западные страны ввели санкции против России. Правительство РФ объявило курс на импортозамещение в IT. Принята программа развития отечественных технологий.</p>
+        </div>
+      </div>
+      <div class="tl-item right">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2015</div>
+          <h4>Реестр Минцифры и ФЗ №188</h4>
+          <p>Создан реестр отечественного программного обеспечения. Принят закон, обязывающий государственных заказчиков при закупках отдавать приоритет российскому ПО. Первые записи в реестре — несколько сотен продуктов.</p>
+        </div>
+      </div>
+      <div class="tl-item left">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2017</div>
+          <h4>Национальная программа «Цифровая экономика»</h4>
+          <p>Принята комплексная стратегия цифровой трансформации России. Установлены целевые показатели по внедрению отечественного ПО в ключевых отраслях. Выделено масштабное финансирование.</p>
+        </div>
+      </div>
+      <div class="tl-item right">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2020</div>
+          <h4>Конституционные поправки и ускорение</h4>
+          <p>Закреплены требования к защите информационного суверенитета. Число продуктов в реестре Минцифры превысило 8000. Началось масштабное внедрение Astra Linux в госструктуры.</p>
+        </div>
+      </div>
+      <div class="tl-item left">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2022</div>
+          <h4>Пакет санкций и уход иностранных компаний</h4>
+          <p>После февраля 2022 г. Россию покинули Microsoft, SAP, Oracle, Cisco, Adobe и другие. Указ №250 обязал госструктуры перейти на отечественное ПО до 2025 года. Реестр Минцифры превысил 14 000 продуктов.</p>
+        </div>
+      </div>
+      <div class="tl-item right">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2023</div>
+          <h4>Масштабный переход и адаптация</h4>
+          <p>Крупные банки, госкорпорации и министерства перешли на отечественные СУБД и офисные пакеты. МойОфис и Р7-Офис стали стандартами в госсекторе. Яндекс.Облако и SberCloud активно конкурируют за корпоративный рынок.</p>
+        </div>
+      </div>
+      <div class="tl-item left">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2025</div>
+          <h4>Дедлайн перехода критической инфраструктуры</h4>
+          <p>Вступил в силу запрет на использование иностранного ПО на объектах критической информационной инфраструктуры (КИИ). Продолжается разработка отечественных процессоров нового поколения.</p>
+        </div>
+      </div>
+      <div class="tl-item right">
+        <div class="tl-dot"></div>
+        <div class="tl-card pixel-card">
+          <div class="tl-year">2030</div>
+          <h4>Целевой горизонт</h4>
+          <p>Планируемое достижение 90% доли отечественного ПО в государственном секторе. Создание полноценной экосистемы отечественных промышленных и потребительских технологий.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- СТАТИСТИКА -->
+  <section id="stats" class="section section-dark">
+    <div class="section-header">
+      <div class="section-icon">📊</div>
+      <h2 class="section-title">Цифры и статистика</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-big pixel-card">
+        <div class="stat-number" data-target="16000">0</div>
+        <div class="stat-label">Продуктов в реестре Минцифры (2024)</div>
+      </div>
+      <div class="stat-big pixel-card">
+        <div class="stat-number" data-target="90">0</div>
+        <div class="stat-label">% — целевая доля отечественного ПО в госсекторе к 2030</div>
+      </div>
+      <div class="stat-big pixel-card">
+        <div class="stat-number" data-target="2022">0</div>
+        <div class="stat-label">Год — пиковый рост спроса на отечественное ПО</div>
+      </div>
+      <div class="stat-big pixel-card">
+        <div class="stat-number" data-target="300">0</div>
+        <div class="stat-label">+ млрд ₽ ежегодная господдержка IT-отрасли</div>
+      </div>
+    </div>
+    <div class="bars-section">
+      <h3>Доля отечественного ПО по секторам (оценка 2024)</h3>
+      <div class="bar-item">
+        <span class="bar-label">Офисное ПО (госсектор)</span>
+        <div class="bar-outer"><div class="bar-inner" style="width:72%"><span>72%</span></div></div>
+      </div>
+      <div class="bar-item">
+        <span class="bar-label">Операционные системы (госсектор)</span>
+        <div class="bar-outer"><div class="bar-inner" style="width:65%"><span>65%</span></div></div>
+      </div>
+      <div class="bar-item">
+        <span class="bar-label">СУБД (предприятия)</span>
+        <div class="bar-outer"><div class="bar-inner" style="width:58%"><span>58%</span></div></div>
+      </div>
+      <div class="bar-item">
+        <span class="bar-label">Облачные сервисы</span>
+        <div class="bar-outer"><div class="bar-inner" style="width:51%"><span>51%</span></div></div>
+      </div>
+      <div class="bar-item">
+        <span class="bar-label">Промышленное ПО (САПР/ERP)</span>
+        <div class="bar-outer"><div class="bar-inner" style="width:44%"><span>44%</span></div></div>
+      </div>
+      <div class="bar-item">
+        <span class="bar-label">Аппаратное обеспечение</span>
+        <div class="bar-outer"><div class="bar-inner" style="width:28%"><span>28%</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРИМЕРЫ КОМПАНИЙ -->
+  <section id="examples" class="section">
+    <div class="section-header">
+      <div class="section-icon">🏭</div>
+      <h2 class="section-title">Примеры реального перехода</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="examples-grid">
+      <div class="ex-card pixel-card">
+        <div class="ex-header">
+          <span class="ex-icon">🏦</span>
+          <div>
+            <h4>Сбербанк</h4>
+            <span class="ex-sector">Финансовый сектор</span>
+          </div>
+        </div>
+        <p>Мигрировал с Oracle DB на Postgres Pro для ключевых систем. Перешёл с SAP на 1С:ERP для части бизнес-процессов. Разработал собственную облачную платформу SberCloud для внутренних нужд и внешнего рынка.</p>
+        <div class="ex-tags"><span class="tag">Postgres Pro</span><span class="tag">1С</span><span class="tag">SberCloud</span></div>
+      </div>
+      <div class="ex-card pixel-card">
+        <div class="ex-header">
+          <span class="ex-icon">⚛️</span>
+          <div>
+            <h4>Росатом</h4>
+            <span class="ex-sector">Атомная промышленность</span>
+          </div>
+        </div>
+        <p>Активно внедряет отечественное ПО на всех предприятиях. Использует Astra Linux, Postgres Pro, отечественные САПР. Развивает собственные ИТ-продукты через дочернюю компанию «Гринатом».</p>
+        <div class="ex-tags"><span class="tag">Astra Linux</span><span class="tag">Postgres Pro</span><span class="tag">КОМПАС-3D</span></div>
+      </div>
+      <div class="ex-card pixel-card">
+        <div class="ex-header">
+          <span class="ex-icon">🏛</span>
+          <div>
+            <h4>Министерство обороны РФ</h4>
+            <span class="ex-sector">Государственный сектор</span>
+          </div>
+        </div>
+        <p>Полностью перешло на Astra Linux Special Edition и процессоры Эльбрус для секретных систем. Использует сертифицированные СКЗИ КриптоПро. Все ключевые АСУ работают на отечественном ПО.</p>
+        <div class="ex-tags"><span class="tag">Astra Linux SE</span><span class="tag">Эльбрус</span><span class="tag">КриптоПро</span></div>
+      </div>
+      <div class="ex-card pixel-card">
+        <div class="ex-header">
+          <span class="ex-icon">✈️</span>
+          <div>
+            <h4>Аэрофлот</h4>
+            <span class="ex-sector">Транспорт и логистика</span>
+          </div>
+        </div>
+        <p>Перешёл с SAP ERP на отечественные системы управления. Внедряет российские системы бронирования и управления рейсами. Использует TrueConf для внутренних видеоконференций.</p>
+        <div class="ex-tags"><span class="tag">1С:ERP</span><span class="tag">TrueConf</span><span class="tag">МойОфис</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОБЛЕМЫ И ВЫЗОВЫ -->
+  <section class="section section-dark">
+    <div class="section-header">
+      <div class="section-icon">⚠️</div>
+      <h2 class="section-title">Проблемы и вызовы</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="challenges-grid">
+      <div class="chal-card pixel-card">
+        <div class="chal-icon">🔴</div>
+        <h4>Технологический разрыв</h4>
+        <p>Отечественные решения нередко уступают зарубежным аналогам по функциональности и производительности, особенно в промышленном ПО и аппаратуре.</p>
+      </div>
+      <div class="chal-card pixel-card">
+        <div class="chal-icon">🟡</div>
+        <h4>Кадровый дефицит</h4>
+        <p>После 2022 года часть IT-специалистов эмигрировала. Нехватка квалифицированных разработчиков тормозит развитие отечественных продуктов.</p>
+      </div>
+      <div class="chal-card pixel-card">
+        <div class="chal-icon">🟡</div>
+        <h4>Совместимость форматов</h4>
+        <p>Проблемы с совместимостью файлов и протоколов при переходе с иностранных систем. Особенно актуально для сложных документов и таблиц.</p>
+      </div>
+      <div class="chal-card pixel-card">
+        <div class="chal-icon">🔴</div>
+        <h4>Производство микроэлектроники</h4>
+        <p>Россия пока не имеет собственных современных фабрик полного цикла. Производство чипов Эльбрус и Байкал зависит от тайваньских и китайских подрядчиков.</p>
+      </div>
+      <div class="chal-card pixel-card">
+        <div class="chal-icon">🟠</div>
+        <h4>Высокая стоимость перехода</h4>
+        <p>Миграция с устоявшихся иностранных систем требует значительных временных и финансовых затрат на обучение персонала и адаптацию процессов.</p>
+      </div>
+      <div class="chal-card pixel-card">
+        <div class="chal-icon">🟢</div>
+        <h4>Экосистема и поддержка</h4>
+        <p>Активно формируется рынок партнёров и интеграторов. Число сертифицированных специалистов по отечественным продуктам растёт год от года.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- КВИЗ -->
+  <section id="quiz" class="section">
+    <div class="section-header">
+      <div class="section-icon">🎮</div>
+      <h2 class="section-title">Проверь себя — Квиз</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="quiz-container pixel-card">
+      <div id="quiz-area">
+        <div class="quiz-progress">
+          <span id="quiz-progress-text">Вопрос 1 из 8</span>
+          <div class="progress-bar"><div class="progress-fill" id="quiz-progress-bar" style="width:12.5%"></div></div>
+        </div>
+        <div class="quiz-question" id="quiz-question">Загрузка вопроса...</div>
+        <div class="quiz-options" id="quiz-options"></div>
+        <div class="quiz-feedback hidden" id="quiz-feedback"></div>
+        <button class="quiz-next hidden" id="quiz-next" onclick="nextQuestion()">[ СЛЕДУЮЩИЙ ВОПРОС ]</button>
+      </div>
+      <div id="quiz-result" class="hidden">
+        <div class="result-icon">🏆</div>
+        <h3>Результат</h3>
+        <div class="result-score" id="result-score"></div>
+        <div class="result-msg" id="result-msg"></div>
+        <button class="quiz-next" onclick="restartQuiz()">[ ПРОЙТИ ЗАНОВО ]</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>🇷🇺 Импортозамещение в IT</h4>
+        <p>Учебный проект по обществознанию. Исследование направлений технологического суверенитета России.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="#theory">Теория</a></li>
+          <li><a href="#directions">Направления</a></li>
+          <li><a href="#software">Отечественное ПО</a></li>
+          <li><a href="#hardware">Аппаратура</a></li>
+          <li><a href="#timeline">Хронология</a></li>
+          <li><a href="#stats">Статистика</a></li>
+          <li><a href="#examples">Примеры</a></li>
+          <li><a href="#quiz">Квиз</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Источники</h4>
+        <ul>
+          <li>Реестр Минцифры России</li>
+          <li>Нацпрограмма «Цифровая экономика»</li>
+          <li>Указ Президента №250 (2022)</li>
+          <li>ФЗ №188 о закупках отечественного ПО</li>
+          <li>Открытые данные Росстата</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 | Обществознание | Импортозамещение в IT | Учебный проект</span>
+      <span class="footer-blink">█</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
