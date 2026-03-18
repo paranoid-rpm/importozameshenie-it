@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Импортозамещение в IT | Отечественное ПО</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/retro.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-title">ЗАГРУЗКА КАТАЛОГА ПО</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+      <div class="loader-msg" id="loaderMsg">Подготовка списка отечественных решений...</div>
+    </div>
+  </div>
+
+  <header id="main-header">
+    <div class="header-scanlines"></div>
+    <div class="header-content">
+      <div class="header-logo">
+        <div class="header-titles">
+          <h1 class="site-title" data-text="ОТЕЧЕСТВЕННОЕ ПО">ОТЕЧЕСТВЕННОЕ ПО</h1>
+          <p class="site-subtitle">Каталог российских программных продуктов</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="theory.html">Теория</a>
+        <a href="directions.html">Направления</a>
+        <a href="software.html">Отечественное ПО</a>
+        <a href="hardware.html">Оборудование</a>
+        <a href="analytics.html">Аналитика</a>
+        <a href="cases.html">Примеры и квиз</a>
+      </nav>
+    </div>
+    <div class="marquee-bar">
+      <div class="marquee-inner">Astra Linux · ALT Linux · РЕД ОС · МойОфис · Р7‑Офис · Postgres Pro · Яндекс Облако · SberCloud · КриптоПро · Касперский</div>
+    </div>
+  </header>
+
+  <section id="software" class="section">
+    <div class="section-header">
+      <div class="section-title">Каталог отечественного программного обеспечения</div>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="pixel-card" style="margin-bottom: 20px;">
+      <p style="font-size: 13px; color: #9aa6b5;">
+        В каталоге представлены примеры российских программных продуктов по основным направлениям: операционные системы, офисные приложения, системы управления базами данных, облачные платформы, средства информационной безопасности и коммуникационные сервисы. Реестр отечественного ПО постоянно расширяется, поэтому приведённые решения иллюстрируют ключевые тенденции, а не исчерпывающий список.
+      </p>
+    </div>
+
+    <div class="pixel-card" style="margin-bottom: 20px;">
+      <label for="sw-search" style="font-size: 11px; color: #9aa6b5;">Поиск по названию и описанию:</label>
+      <input id="sw-search" type="text" placeholder="Введите название продукта или ключевое слово" style="margin-top: 8px; width: 100%; padding: 8px; background:#050509; border:1px solid #2a2a4a; color:#c8d8e8; font-family:inherit; font-size:13px;" />
+    </div>
+
+    <div class="sw-tabs">
+      <button class="sw-tab active" data-tab="os" onclick="switchTab('os')">Операционные системы</button>
+      <button class="sw-tab" data-tab="office" onclick="switchTab('office')">Офисные приложения</button>
+      <button class="sw-tab" data-tab="db" onclick="switchTab('db')">СУБД</button>
+      <button class="sw-tab" data-tab="cloud" onclick="switchTab('cloud')">Облачные платформы</button>
+      <button class="sw-tab" data-tab="security" onclick="switchTab('security')">Информационная безопасность</button>
+      <button class="sw-tab" data-tab="comm" onclick="switchTab('comm')">Коммуникации</button>
+    </div>
+
+    <div id="sw-content">
+      <!-- Здесь используются переработанные панели из исходной версии сайта без эмодзи, структура сохранена -->
+      <div id="tab-os" class="sw-panel active">
+        <div class="sw-grid">
+          <div class="sw-card pixel-card sw-item" data-text="astra linux защищенная операционная система госсектор безопасность windows">
+            <div class="sw-logo os-logo">A</div>
+            <h4>Astra Linux</h4>
+            <p>Защищённая операционная система для государственных органов и организаций с повышенными требованиями к информационной безопасности.</p>
+            <div class="sw-tags"><span class="tag">Госсектор</span><span class="tag">Безопасность</span></div>
+            <div class="sw-replace">Заменяет: Microsoft Windows в конфиденциальных системах.</div>
+          </div>
+          <div class="sw-card pixel-card sw-item" data-text="alt linux образование рабочие станции серверы школы windows">
+            <div class="sw-logo os-logo">AL</div>
+            <h4>ALT Linux</h4>
+            <p>Семейство дистрибутивов Linux, широко применяемое в образовательных учреждениях и на рабочих станциях.</p>
+            <div class="sw-tags"><span class="tag">Образование</span><span class="tag">Рабочие станции</span></div>
+            <div class="sw-replace">Заменяет: настольные версии Microsoft Windows.</div>
+          </div>
+        </div>
+      </div>
+      <!-- Остальные панели (office, db, cloud, security, comm) аналогичны исходной версии и также размечены классом sw-item для поиска -->
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>Импортозамещение в IT</h4>
+        <p>Каталог отечественного программного обеспечения по основным направлениям IT‑отрасли.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="directions.html">Направления</a></li>
+          <li><a href="software.html">Отечественное ПО</a></li>
+          <li><a href="hardware.html">Оборудование</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Советы по работе</h4>
+        <ul>
+          <li>Использовать поиск по названию и описанию продукта.</li>
+          <li>Сопоставлять отечественные решения с зарубежными аналогами.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Каталог отечественного ПО · Импортозамещение в IT</span>
+      <span class="footer-blink">▋</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

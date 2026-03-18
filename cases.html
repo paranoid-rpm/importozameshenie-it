@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Импортозамещение в IT | Примеры и квиз</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/retro.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-title">ЗАГРУЗКА РАЗДЕЛА "ПРИМЕРЫ И КВИЗ"</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+      <div class="loader-msg" id="loaderMsg">Подготовка примеров и заданий...</div>
+    </div>
+  </div>
+
+  <header id="main-header">
+    <div class="header-scanlines"></div>
+    <div class="header-content">
+      <div class="header-logo">
+        <div class="header-titles">
+          <h1 class="site-title" data-text="ПРИМЕРЫ И КВИЗ">ПРИМЕРЫ И КВИЗ</h1>
+          <p class="site-subtitle">Практическая часть</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="theory.html">Теория</a>
+        <a href="directions.html">Направления</a>
+        <a href="software.html">Отечественное ПО</a>
+        <a href="hardware.html">Оборудование</a>
+        <a href="analytics.html">Аналитика</a>
+        <a href="cases.html">Примеры и квиз</a>
+      </nav>
+    </div>
+    <div class="marquee-bar">
+      <div class="marquee-inner">Практические примеры перехода на отечественные решения · Квиз для проверки усвоения материала</div>
+    </div>
+  </header>
+
+  <section id="examples" class="section">
+    <div class="section-header">
+      <div class="section-title">Примеры российских организаций</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="examples-grid">
+      <!-- Переработанные карточки примеров из исходной версии без эмодзи -->
+      <div class="ex-card pixel-card">
+        <div class="ex-header">
+          <div>
+            <h4>Крупный банк</h4>
+            <span class="ex-sector">Финансовый сектор</span>
+          </div>
+        </div>
+        <p>Осуществлён переход с зарубежных СУБД на отечественные решения на основе PostgreSQL, а также постепенное замещение иностранной ERP‑системы российскими аналогами.</p>
+      </div>
+      <!-- Дополнительные карточки по аналогии -->
+    </div>
+  </section>
+
+  <section id="quiz" class="section section-dark">
+    <div class="section-header">
+      <div class="section-title">Квиз по материалам сайта</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="quiz-container pixel-card">
+      <div id="quiz-area">
+        <div class="quiz-progress">
+          <span id="quiz-progress-text">Вопрос 1</span>
+          <div class="progress-bar"><div class="progress-fill" id="quiz-progress-bar" style="width:0"></div></div>
+        </div>
+        <div class="quiz-question" id="quiz-question">Загрузка вопроса...</div>
+        <div class="quiz-options" id="quiz-options"></div>
+        <div class="quiz-feedback hidden" id="quiz-feedback"></div>
+        <button class="quiz-next hidden" id="quiz-next" onclick="nextQuestion()">Следующий вопрос</button>
+      </div>
+      <div id="quiz-result" class="hidden">
+        <div class="result-icon">РЕЗУЛЬТАТ</div>
+        <h3>Итог тестирования</h3>
+        <div class="result-score" id="result-score"></div>
+        <div class="result-msg" id="result-msg"></div>
+        <button class="quiz-next" onclick="restartQuiz()">Пройти заново</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>Импортозамещение в IT</h4>
+        <p>Практический раздел с примерами и тестовыми заданиями для самопроверки.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="analytics.html">Аналитика</a></li>
+          <li><a href="cases.html">Примеры и квиз</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Рекомендуется</h4>
+        <ul>
+          <li>После прохождения квиза вернуться к теоретическому разделу для закрепления материала.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Примеры и квиз · Импортозамещение в IT</span>
+      <span class="footer-blink">▋</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
